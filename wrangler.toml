@@ -10,7 +10,7 @@ enabled = true
 [vars]
 RETENTION_DAYS = "30"
 MAIL_DOMAIN = "autosoc.my.id"
-MAIN_ADDRESS = "utama@domainkamu.com"
+MAIN_ADDRESS = "damian@autosoc.my.id"
 
 [[d1_databases]]
 binding = "DB"
