@@ -9,13 +9,13 @@ enabled = true
 
 [vars]
 RETENTION_DAYS = "30"
-MAIL_DOMAIN = "domainkamu.com"
+MAIL_DOMAIN = "autosoc.my.id"
 MAIN_ADDRESS = "utama@domainkamu.com"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "gebang-inbox-db"
-database_id = "TEMPEL_DATABASE_ID"
+database_id = "736cacc0-cf7a-4e26-9ab6-e567e3beae63"
 migrations_dir = "migrations"
 
 [triggers]
